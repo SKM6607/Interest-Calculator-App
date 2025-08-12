@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="32dp">
+        <EditText
+            android:id="@+id/PrincipalAmount"
+            android:inputType="numberDecimal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Enter Principal Amount"
+            android:textColor="@color/teal_200"
+            android:textColorHint="@color/black"
+            />
+        <EditText
+            android:id="@+id/InterestRate"
+            android:inputType="numberDecimal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Enter Interest Rate (xx.xx%) "
+            android:textColorHint="@color/black"
+            android:textColor="@color/teal_200"
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter the Time Period (in months)"
+            android:textSize="16dp"
+            android:layout_gravity="center_horizontal"
+            />
+        <Spinner
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/DropDownMenuMyActivity"
+            />
+        <RadioGroup
+            android:id="@+id/Interests"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="25dp"
+            android:orientation="horizontal"
+            >
+                <RadioButton
+                    android:id="@+id/SimpleInterest"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:tag="SI"
+                    android:text="Simple Interest" />
+                <RadioButton
+                    android:id="@+id/CompoundInterest"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="24dp"
+                    android:tag="CI"
+                    android:text="Compound Interest" />
+
+        </RadioGroup>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Calculate Interest"
+            android:id="@+id/CalculateInterest"/>
+        <TextView
+            android:layout_marginTop="32dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="The Interest Amount💰: 0.00"
+            android:id="@+id/InterestAmountTextDisplay" />
+        <TextView
+            android:id="@+id/FinalAmountText"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="The Final Amount💰: 0.00" />
+        <TextView
+            android:id="@+id/RateText"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="The Rate of Interest️📝: 0.00%" />
+        <TextView
+            android:id="@+id/DurationText"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="The Duration📆: 0 months" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Made with Love by Koushik\n                 Github🔽"
+            android:layout_marginTop="200dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:autoLink="web"
+            android:text="https://github.com/SKM6607"
+            android:linksClickable="true"/>
+        </LinearLayout>
+</ScrollView>
